@@ -1,0 +1,34 @@
+PORTFOLIO DE SOFIA DAGUZAN - version noir / jaune / bordeaux
+============================================================
+Ouvrir : double-clique sur index.html (aucun serveur nécessaire, les polices sont dans le dossier).
+
+Pages
+-----
+index.html             Accueil (Portfolio, Qui suis je ?, Compétences, Formation / Expérience)
+mes-projets.html       10 projets (Cycle'up renvoie vers un-projet.html)
+un-projet.html         Page Cycle'up (modèle de la maquette)
+projets/*.html         Une page « vierge » par autre projet, même mise en page que Cycle'up
+modele-projet.html     Modèle vide pour un nouveau projet
+contact.html           Téléphone + mail + bouton Linkedin (sans formulaire)
+cv.html                CV (image du PDF, mis à jour) + bouton Télécharger
+mentions-legales.html  À compléter (hébergeur)
+
+À faire en priorité
+-------------------
+- contact.html : mets ton lien LinkedIn à la place du # du bouton « Linkedin ».
+- Remplace les vignettes de assets/img/projets/ par tes images d'origine (même nom de fichier) :
+  elles viennent de la maquette, donc elles sont en basse définition.
+- Logo : repris de ta maquette (assets/img/logo.svg). Si tu as le fichier d origine, remplace-le (fond transparent).
+- mentions-legales.html : indique ton hébergeur.
+
+Compléter une page projet (projets/xxx.html)
+--------------------------------------------
+1. Titre : texte dans <h1>.
+2. Photo : remplace assets/img/projets/<nom>.jpg (même nom) par ta vraie image.
+3. Outils : remplace chaque bloc <span class="slot">+</span> par l'icône voulue
+   (assets/img/icons/ : davinci, trello, photoshop, affinity, indesign, audition, figma, illustrator, vscode).
+4. Texte : remplace « À compléter » et ajoute des <p>…</p> si besoin.
+
+Nouveau projet : copie modele-projet.html dans projets/, renomme-le, puis ajoute une carte <article class="pcard r1">
+(copie-en une) dans mes-projets.html.
+Couleurs : tout se règle en haut de css/style.css (--yellow, --bord, --bord-d, --foot).

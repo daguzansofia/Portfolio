@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 52" width="80" height="52" preserveAspectRatio="none">
+<path d="M-40 6C-20 6 -5 20 0 50C5 20 20 6 40 6C60 6 75 20 80 50C85 20 100 6 120 6L120 70L-40 70Z" fill="#fecd0c"/>
+<path d="M-40 6C-20 6 -5 20 0 50C5 20 20 6 40 6C60 6 75 20 80 50C85 20 100 6 120 6" fill="none" stroke="#14100a" stroke-width="6"/>
+<path d="M-40 6C-20 6 -5 20 0 50C5 20 20 6 40 6C60 6 75 20 80 50C85 20 100 6 120 6" fill="none" stroke="#fecd0c" stroke-width="1.6" stroke-dasharray="3 3"/>
+</svg>
